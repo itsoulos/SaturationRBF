@@ -257,7 +257,7 @@ Ioannis G.
 \begin_inset Formula $^{1}\quad$
 \end_inset
 
-Department of Informatics and Telecommunications.
+Department of Informatics and Telecommunications,
  University of Ioannina,
  Greece;
  itsoulos@uoi.gr
@@ -268,7 +268,7 @@ Department of Informatics and Telecommunications.
 \begin_inset Formula $^{2}\quad$
 \end_inset
 
-Department of Informatics and Telecommunications.
+Department of Informatics and Telecommunications,
  University of Ioannina,
  Greece;
  charilog@uoi.gr
@@ -313,7 +313,7 @@ Radial Basis Function Networks;
  Numerical Optimization;
  Machine Learning;
  Classification;
- Regression.
+ Regression
 \end_layout
 
 \begin_layout Section
@@ -2040,7 +2040,7 @@ and
 \begin_layout Standard
 \begin_inset Formula 
 \begin{equation}
-\frac{\partial J}{\partial\rho_{j}}=-2\sum^{N}_{i=1}g_{ij}z_{ij}+\frac{\partial J_{\mathrm{width}}}{\partial\rho_{j}}\label{eq:dj2}
+\frac{\partial J}{\partial\rho_{j}}=-2\sum^{N}_{i=1}g_{ij}z_{ij}+\alpha\frac{\partial P_{R}}{\partial\rho_{j}}\label{eq:dj2}
 \end{equation}
 
 \end_inset
@@ -2148,7 +2148,7 @@ Return the optimized network parameters and calculate the prediction and activat
 
 \begin_layout Standard
 For the experimental evaluation,
- the regularization coefficients are selected through the internal validation procedure described in subsection 
+ the regularization coefficients are selected through the internal validation procedure described in Section 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:Selection-of-the"
@@ -2424,7 +2424,7 @@ literal "false"
 BEED
 \series default
 .
- The Bangalore EEG Epilepsy Dataset was introduced by Banu et al.
+ The Bangalore EEG Epilepsy Dataset was introduced by Banu
  
 \begin_inset CommandInset citation
 LatexCommand citep
@@ -3127,7 +3127,7 @@ Yeast
  and the classification procedure involves ten possible cellular localization categories 
 \begin_inset CommandInset citation
 LatexCommand citep
-key "yeast"
+key "ecoli"
 literal "false"
 
 \end_inset
@@ -4904,7 +4904,7 @@ where
 Furthermore,
  the macro-precision and macro-recall measures were employed in order to provide a more comprehensive evaluation of the classification capabilities of the resulting RBF neural networks.
  Both quantities were calculated by assigning equal importance to each available class.
- A zero value was assigned to the corresponding class-level measure when its denominator was equal to zero.
+ A zero value was assigned to any class-level measure (precision, recall or F1 score) whose denominator was equal to zero.
  The related equations are 
 \end_layout
 
@@ -4974,8 +4974,7 @@ F_{1,\mathrm{macro}}=\frac{1}{C}\sum^{C}_{c=1}F_{1,c}\label{eq:macrof1}
 
 \end_inset
 
-A zero value is assigned to the corresponding F1 score when its denominator is equal to zero.
- Similarly,
+Similarly,
  for the regression datasets,
  the mean squared error (MSE) of the corresponding test set was calculated using the following equation:
 \end_layout
@@ -12240,7 +12239,7 @@ tuple "list"
 \end_inset
 
 ,
- the experimental results obtained after applying the normalization procedure described in subsection 
+ the experimental results obtained after applying the normalization procedure described in Section 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:Data-preprocessing"
@@ -19600,14 +19599,14 @@ L2
 
 \series bold
 \size scriptsize
-Soft
+Soft-Div
 \end_layout
 
 \begin_layout Plain Layout
 
 \series bold
 \size scriptsize
-Div-L2
+L2
 \end_layout
 
 \end_inset
@@ -22776,7 +22775,19 @@ tuple "list"
 \end_inset
 
 ,
- the corresponding experimental results obtained after applying the normalization procedure described in Section 3.2.1 are presented.
+ the corresponding experimental results obtained after applying the normalization procedure described in Section 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Data-preprocessing"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ are presented.
  In this experimental configuration,
  the lowest average NMSE (0.2263) is obtained by the DSP-SOFT-L2 method,
  closely followed by the DSP-DUAL-L2 method (0.2264).
@@ -22936,7 +22947,7 @@ L2
 
 \series bold
 \size scriptsize
-Soft-
+Soft
 \end_layout
 
 \begin_layout Plain Layout
@@ -24410,7 +24421,7 @@ fy
 \begin_layout Plain Layout
 
 \size scriptsize
-\begin_inset Formula $3.699\times10^{-5}$
+\begin_inset Formula $3.699\times10^{-9}$
 \end_inset
 
 
@@ -26295,7 +26306,7 @@ L2
 \begin_layout Plain Layout
 
 \series bold
-Soft-
+Soft
 \end_layout
 
 \begin_layout Plain Layout
@@ -26312,7 +26323,7 @@ L2
 \begin_layout Plain Layout
 
 \series bold
-Soft-Div-
+Soft-Div
 \end_layout
 
 \begin_layout Plain Layout
@@ -42599,7 +42610,19 @@ tuple "list"
 
 \end_inset
 
- illustrates the percentage of training executions for which the estimated condition number of the activation matrix was recorded as infinite according to the numerical criterion described in Section 3.2.4.
+ illustrates the percentage of training executions for which the estimated condition number of the activation matrix was recorded as infinite according to the numerical criterion described in Section 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Evaluation-of-activation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
  As can be seen from the figure,
  the proposed activation regularization techniques considerably reduce the occurrence of such cases compared with the standard training procedure.
 \end_layout
@@ -42699,7 +42722,7 @@ Similarly,
  These experimental findings indicate that conventional weight regularization alone does not necessarily prevent numerical degeneracy of the activation matrix.
  Nevertheless,
  the condition numbers were estimated using the corresponding Gram matrices,
- and the reported infinite values should be interpreted according to the numerical threshold described in subsection 
+ and the reported infinite values should be interpreted according to the numerical threshold described in Section 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:Evaluation-of-activation"
@@ -45889,7 +45912,7 @@ The incorporation of the additional activation diversity penalty produces intere
 \end_layout
 
 \begin_layout Standard
-The statistical analysis presented in subsection 
+The statistical analysis presented in Section 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "subsec:Statistical-comparison-against"
@@ -46046,11 +46069,11 @@ I.G.T.
 \end_layout
 
 \begin_layout Funding
-This research has been financed by the European Union :
- Next Generation EU through the Program Greece 2.0 National Recovery and Resilience Plan ,
+This research has been financed by the European Union:
+ Next Generation EU through the Program Greece 2.0 National Recovery and Resilience Plan,
  under the call RESEARCH – CREATE – INNOVATE,
  project name “iCREW:
- Intelligent small craft simulator for advanced crew training using Virtual Reality techniques" (project code:TAEDK-06195).
+ Intelligent small craft simulator for advanced crew training using Virtual Reality techniques” (project code: TAEDK-06195).
 \end_layout
 
 \begin_layout Institutional Review
@@ -46835,7 +46858,7 @@ Z.H.
  Zhou,Y.
  Jiang,
  NeC4.5:
- neural ensemble based C4.5," in IEEE Transactions on Knowledge and Data Engineering 
+ neural ensemble based C4.5, IEEE Transactions on Knowledge and Data Engineering 
 \series bold
 16
 \series default
@@ -46881,10 +46904,10 @@ literal "false"
 G.
  Demiroz,
  H.A.
- Govenir,
+ Güvenir,
  N.
  Ilter,
- Learning Differential Diagnosis of Eryhemato-Squamous Diseases using Voting Feature Intervals,
+ Learning Differential Diagnosis of Erythemato-Squamous Diseases using Voting Feature Intervals,
  Artificial Intelligence in Medicine.
  
 \series bold
@@ -47143,10 +47166,10 @@ literal "false"
 
 \end_inset
 
-G.
+B.
  Cestnik,
  I.
- Konenenko,
+ Kononenko,
  I.
  Bratko,
  Assistant-86:
@@ -47704,23 +47727,6 @@ P.
 \begin_layout Bibliography
 \begin_inset CommandInset bibitem
 LatexCommand bibitem
-key "yeast"
-literal "false"
-
-\end_inset
-
-P.
- Horton and K.
- Nakai,
- “A Probabilistic Classification System for Predicting the Cellular Localization Sites of Proteins,” Proceedings of the Fourth International Conference on Intelligent Systems for Molecular Biology (ISMB),
- pp.
- 109–115,
- 1996.
-\end_layout
-
-\begin_layout Bibliography
-\begin_inset CommandInset bibitem
-LatexCommand bibitem
 label "(2007)"
 key "eeg1"
 literal "false"
@@ -47888,7 +47894,7 @@ literal "false"
 D.
  Harrison and D.L.
  Rubinfeld,
- Hedonic prices and the demand for clean ai,
+ Hedonic prices and the demand for clean air,
  J.
  Environ.
  Economics & Management 
@@ -47958,6 +47964,7 @@ R.D.
  Lewis,
  M.J.E.
  Sternberg,
+ Drug design by machine learning: the use of inductive logic programming to model the structure-activity relationships of trimethoprim analogues binding to dihydrofolate reductase,
  Proc.
  Nat.
  Acad.
@@ -47970,20 +47977,6 @@ R.D.
  pp.
  11322–11326,
  1992.
- Machine Learning.
- arXiv 2022,
- arXiv:2208.04564.
- 
-\begin_inset Flex URL
-status collapsed
-
-\begin_layout Plain Layout
-https://doi.org/10.48550/arXiv.2208.04564
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Bibliography
